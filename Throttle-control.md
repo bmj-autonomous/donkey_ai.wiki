@@ -1,5 +1,5 @@
 
-
+# DS3 Controls
         * top2 = PS3 dpad up => increase throttle scale
         * base = PS3 dpad down => decrease throttle scale
         * base2 = PS3 dpad left => increase steering scale
