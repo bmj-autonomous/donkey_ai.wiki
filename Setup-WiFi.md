@@ -8,8 +8,8 @@ sudo nano /etc/hostname
 
 
 # Troubleshooting: 
-Can't ping the RPi?
-Ping the host FROM the Rpi!!!
+Can't ping the RPi from the host?
+Try the opposite: ping the host FROM the Rpi!
 
 # Other notes
 
