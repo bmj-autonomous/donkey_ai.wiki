@@ -67,15 +67,15 @@ sudo qemu-system-arm \
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-• sudo qemu-system-arm: you need to run QEMU as root
-• -kernel: this is the path to the QEMU kernel we downloaded in the previous step
-• -append: here we are providing the boot args direct to the kernel, telling it where to find it's root filesytem and what type it is
-• -hda: here we're attaching the disk image itself
-• -cpu/-m: this sets the CPU type and RAM limit to match a Raspberry Pi
-• -M: this sets the machine we are emulating. versatilepb is the 'ARM Versatile/PB' machine
-• -no-reboot: just tells QEMU to exit rather than rebooting the machine
-• -serial: redirects the machine's virtual serial port to our host's stdio
-• -net: this configures the machine's network stack to attach a NIC, use the user-mode stack, connect the host's vnet0 TAP device to the new NIC and don't use config scripts.
+* • sudo qemu-system-arm: you need to run QEMU as root
+* • -kernel: this is the path to the QEMU kernel we downloaded in the previous step
+* • -append: here we are providing the boot args direct to the kernel, telling it where to find it's root filesytem and what type it is
+* • -hda: here we're attaching the disk image itself
+* • -cpu/-m: this sets the CPU type and RAM limit to match a Raspberry Pi
+* • -M: this sets the machine we are emulating. versatilepb is the 'ARM Versatile/PB' machine
+* • -no-reboot: just tells QEMU to exit rather than rebooting the machine
+* • -serial: redirects the machine's virtual serial port to our host's stdio
+* • -net: this configures the machine's network stack to attach a NIC, use the user-mode stack, connect the host's vnet0 TAP device to the new NIC and don't use config scripts.
 
 
 TRY 1: 
