@@ -74,7 +74,77 @@ rsync -opts <sourcedir> <targetdir>
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-## 5. Train model
-## 6. Transfer model to car
+# 5. Train model
+**ACTIVATE the environment!!!**
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+act drive
+python ~/d2/manage.py train --tub ~/d2/data/tub_30_18-03-28 --model ~/d2/models/mypilot2
+python ~/d2/manage.py train --tub ~/d2/data/tub_47_18-04-08 --model ~/d2/models/mypilot3
+python ~/d2/manage.py train --tub ~/d2/data/tub_51_18-04-09 --model ~/d2/models/mypilot51
+python ~/d2/manage.py train --tub ~/d2/data/tub_61_18-04-11 --model ~/d2/models/mypilot61
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+(Syntax)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ python ~/d2/manage.py train 
+    --tub <tub folder names comma separated> 
+    --model ./models/mypilot
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+python ~/d2/manage.py train --tub ./data/tub_9_18-03-25 --model mypilot
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+# 6. Transfer model to car
+rsync -v ~/d2/models/mypilot3 pi@dtwo:~/d2/models/
+rsync -v ~/d2/models/mypilot51 pi@192.168.2.137:~/d2/models/
+rsync -v ~/d2/models/mypilot61 pi@192.168.2.160:~/d2/models/
+
+Transfering a model BACK from the pi...
+rsync -v pi@dtwo:~/d2/models/mypilot2 ~/d2/models
+
+Syntax
+rsync -r ~/d2/models/ pi@<your_ip_address>:~/d2/models/
+rsync -r ~/d2/models/ pi@dtwo:~/d2/models/
+rsync -r ~/d2/models/ pi@dtwo:~/d2/models/
+
+
 ## 7. Autonomous drive
+
+
+Syntax
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+python ~/d2/manage.py drive --model ~/d2/models/MODELNAME
+
+
+python manage.py drive --model ~/d2/models/mypilot
+python manage.py drive --model ~/d2/models/mypilot2
+python ~/d2/manage.py drive --model ~/d2/models/mypilot3
+python ~/d2/manage.py drive --model ~/d2/models/mypilot51
+python ~/d2/manage.py drive --model ~/d2/models/mypilot61
+
+192.168.2.127:8887
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+Go to web browser
+ 
+<IP ADDRESS OF PI>:8887
+
+Select constant throttle, try 17%
+
+Select local angle 
+
+Press i key to start
+
+Start recording
+
+
+
+
 
