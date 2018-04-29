@@ -1,8 +1,11 @@
 Welcome to the donkey_ai wiki!
 
-Install QEMU
+# Virtualizing RPi
+No success yet
 
-Download image file
+## Install QEMU
+
+## Download image file
 https://www.raspberrypi.org/downloads/raspbian/
 RASPBIAN STRETCH WITH DESKTOP
 Image with desktop based on Debian Stretch
@@ -18,7 +21,7 @@ Unzipped into:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-Expand the image file
+## Expand the image file
 This step is optional, but recommended
 When you download the Raspbian image it will be in the raw format, a plain disk image (generally with an .img extension).
 A more efficient option is to convert this to a qcow2 image first. Use the qemu-img command to do this:
@@ -36,7 +39,7 @@ qemu-img resize raspbian-stretch-lite.qcow +6G
 
 You can check on your image using the qemu-img info command
 
-Download the Kernal
+## Download the Kernal
 https://github.com/dhruvvyas90/qemu-rpi-kernel
 
 Into: 
@@ -46,7 +49,7 @@ Into:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-Start
+## Start
 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
