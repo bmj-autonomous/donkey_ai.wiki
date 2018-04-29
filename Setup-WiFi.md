@@ -2,6 +2,7 @@
 Setup  file located here: 
 ~/etc/wpa_supplicant/wpa_supplicant.conf
 
+~~~~~~~~~~~~~~~~~~
 country=US
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
@@ -10,7 +11,9 @@ network={
     ssid="<your network name>"
     psk="<your password>"
 }
+~~~~~~~~~~~~~~~~~~
 
+~~~~~~~~~~~~~~~~~~
 
 country=US
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
@@ -20,6 +23,7 @@ network={
     ssid="name"
     psk="password"
 }
+~~~~~~~~~~~~~~~~~~
 
 
 
