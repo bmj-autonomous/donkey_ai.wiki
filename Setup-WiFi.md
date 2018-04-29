@@ -1,15 +1,47 @@
-# Wifi  setup
+# WPA Supplicant
 Setup  file located here: 
 ~/etc/wpa_supplicant/wpa_supplicant.conf
 
-Hostname
-sudo nano /etc/hostname
+country=US
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+
+network={
+    ssid="<your network name>"
+    psk="<your password>"
+}
+
+
+country=US
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+
+network={
+    ssid="name"
+    psk="password"
+}
+
 
 
 
 # Troubleshooting: 
+## Pi has an IP but can't connect from host ...
 Can't ping the RPi from the host?
 Try the opposite: ping the host FROM the Rpi!
+
+## Linux hostname command
+hostname -I
+    -I, --all-ip-addresses
+
+Hostname
+sudo nano /etc/hostname
+
+    
+Display all network addresses of the host. This option enumerates all configured addresses on all network interfaces. The loopback interface and IPv6 link-local addresses are omitted. Contrary to option -i, this option does not depend on name resolution. Do not make any assumptions about the order of the output.
+
+## Linux ifconfig command
+
+## 
 
 # Other notes
 
