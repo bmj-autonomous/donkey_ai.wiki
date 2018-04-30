@@ -7,6 +7,14 @@
 [[Link-name2|#Installation on RPi]]
 
 
+down vote
+You can give this a try.
+
+# Table of Contents
+1. [Example](#example)
+2. [Example2](#example2)
+3. [Installation on RPi](#installation-on-rpi)
+
 # Installation on RPi
 
 After setup and pull of the repo, the package is installed;
