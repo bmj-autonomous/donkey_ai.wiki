@@ -4,6 +4,10 @@
 * [Installation on RPi](#installation-on-rpi)
 * [entry_points](#entry_points)
 
+1. The github repo is cloned to local. 
+1. The repo package is installed `pip install setup.py`
+    a. This 
+
 # Installation process
 ## Install
 After setup and pull of the repo, the package is installed;
