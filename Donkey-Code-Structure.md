@@ -43,9 +43,9 @@ setup(name='donkeycar',
 
 ## extra_files
 These template files are copied into the target directory;
-* config_defaults.py  - *Settings for i.e. Image res, Loop frequency, Paths, PWM settings*
-* donkey2.py - *Functions 'drive', 'train'  ~asdf~
-* square.py
-* time_stack.py
-* tk1.py
+* `config_defaults.py`  - *Settings for i.e. Image res, Loop frequency, Paths, PWM settings*
+* `donkey2.py` - *Functions `drive`, `train`
+* `square.py`
+* `time_stack.py`
+* `tk1.py`
 
