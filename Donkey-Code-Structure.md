@@ -54,9 +54,11 @@ setup(name='donkeycar',
 From SO: The most popular kind of entry point is the "console_script" entry point, which points to a function that you want made available as a command-line tool to whoever installs your package. 
 
 In this case, the function `execute_from_command_line()` is exposed to CLI by calling ~base.py~ (?). 
+
 ### Exposed commands 
 
 The exposed args are all subclassed from `BaseCommand`, which is a CLI arg parser. 
+
 ~~~
     commands = {
             'createcar': CreateCar,
@@ -69,7 +71,7 @@ The exposed args are all subclassed from `BaseCommand`, which is a CLI arg parse
             'makemovie': MakeMovie,
             'sim': Sim,
                 }
-
+~~~
 #### FindCar
 No args. 
 Run: 
