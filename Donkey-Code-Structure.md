@@ -1,6 +1,6 @@
 # Table of Contents
 
-* Testing TOC...*
+*Testing TOC...*
 * [Installation on RPi](#installation-on-rpi)
 * [entry_points](#entry_points)
 
