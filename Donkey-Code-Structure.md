@@ -16,6 +16,10 @@ Does the same, except with no pip environment tracking.
 A selected subset of configuration options in setup.py;
 
 ~~~
+car_templates=['templates/*']
+web_controller_html = package_files('donkeycar/parts/web_controller/templates', 'donkeycar/')
+extra_files = car_templates + web_controller_html
+
 setup(name='donkeycar',
 
     license='MIT',
@@ -36,3 +40,12 @@ setup(name='donkeycar',
     packages=find_packages(exclude=(['tests', 'docs', 'site', 'env'])),
 )
 ~~~
+
+## extra_files
+These template files are copied into the target directory;
+* config_defaults.py *Image res, Loop frequency, Paths, PWM settings*
+* donkey2.py - 
+* square.py
+* time_stack.py
+* tk1.py
+
