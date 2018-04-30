@@ -44,9 +44,9 @@ Run:
 ~~~
 
 
-## ShowHistogram command
+## NOT EXPOSED: ShowHistogram
 Produce a histogram of record type frequency in the given tub
 
-## ShowPredictionPlots command
+## NOT EXPOSED: ShowPredictionPlots
 Plot model predictions for angle and throttle against data from tubs.
 
