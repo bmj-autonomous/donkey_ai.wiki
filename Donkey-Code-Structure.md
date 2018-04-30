@@ -10,6 +10,7 @@
     1. Files are copied in
     1. A CLI entry point is created at /bin/donkey = `execute_from_command_line()`
 
+1. asdf
 # Installation process
 ## Install
 After setup and pull of the repo, the package is installed;
