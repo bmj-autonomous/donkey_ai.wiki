@@ -50,7 +50,7 @@ setup(name='donkeycar',
 )
 ~~~
 
-## `entry_points`
+## Setup option: entry_points
 From SO: The most popular kind of entry point is the "console_script" entry point, which points to a function that you want made available as a command-line tool to whoever installs your package. 
 
 In this case, the function `execute_from_command_line()` is exposed to CLI by calling ~base.py~ (?). 
@@ -72,7 +72,7 @@ The exposed args are all subclassed from `BaseCommand`, which is a CLI arg parse
             'sim': Sim,
                 }
 ~~~
-#### FindCar
+#### FindCar command
 No args. 
 Run: 
 
@@ -89,7 +89,7 @@ Run:
         print("Your car's ip address is:" )
         os.system(cmd)
 ~~~
-#### CreateCar
+#### CreateCar command
 
 ~~~
         parser = argparse.ArgumentParser(prog='createcar', usage='%(prog)s [options]')
@@ -99,18 +99,20 @@ Run:
 ~~~
 
 
-#### ShowHistogram
+#### ShowHistogram command
 Produce a histogram of record type frequency in the given tub
 
-#### ShowPredictionPlots
+#### ShowPredictionPlots command
 Plot model predictions for angle and throttle against data from tubs.
 
-## `extra_files`
-These template files are copied into the target directory;
+## Setup option: package_data  with extra_files entry
+These files are passed into setup. 
+
+Template files are copied into the target directory;
 * `config_defaults.py` - Settings for i.e. Image res, Loop frequency, Paths, PWM settings
 * `donkey2.py` - Functions `drive`, `train`. 
 * `square.py` - Functions `drive`, `train`. Alternate? Web controller? Delete this???
 * `time_stack.py` - Functions `drive`, `train`. Alternate? Delete this???
 * `tk1.py` - Script to drive a donkey car using a webserver hosted on the vehicle. ? 
 
-
+## Setup option: extras_require
