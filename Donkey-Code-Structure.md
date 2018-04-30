@@ -4,6 +4,8 @@
 [create an anchor](#anchors-in-markdown)
 
 [[Link-name1|#installation-on-rpi]]
+[[Link-name2|#Installation on RPi]]
+
 
 # Installation on RPi
 
