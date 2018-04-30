@@ -1,6 +1,7 @@
-### Exposed commands 
+The following commands are exposed in `donkeycar.management.base:execute_from_command_line()`
 
-The exposed args are all subclassed from `BaseCommand`, which is a CLI arg parser. 
+The exposed args are all subclassed from `BaseCommand`. 
+
 
 ~~~
     commands = {
@@ -14,8 +15,9 @@ The exposed args are all subclassed from `BaseCommand`, which is a CLI arg parse
             'makemovie': MakeMovie,
             'sim': Sim,
                 }
+
 ~~~
-#### FindCar command
+## FindCar command
 No args. 
 Run: 
 
@@ -32,7 +34,7 @@ Run:
         print("Your car's ip address is:" )
         os.system(cmd)
 ~~~
-#### CreateCar command
+## CreateCar command
 
 ~~~
         parser = argparse.ArgumentParser(prog='createcar', usage='%(prog)s [options]')
@@ -42,9 +44,9 @@ Run:
 ~~~
 
 
-#### ShowHistogram command
+## ShowHistogram command
 Produce a histogram of record type frequency in the given tub
 
-#### ShowPredictionPlots command
+## ShowPredictionPlots command
 Plot model predictions for angle and throttle against data from tubs.
 
