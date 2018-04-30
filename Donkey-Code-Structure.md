@@ -85,68 +85,7 @@ In this case, the function `execute_from_command_line()` is exposed to CLI by ca
 /home/batman/anaconda3/bin/donkey
 ~~~
 
-### Exposed commands 
-
-The exposed args are all subclassed from `BaseCommand`, which is a CLI arg parser. 
-
-~~~
-    commands = {
-            'createcar': CreateCar,
-            'findcar': FindCar,
-            'calibrate': CalibrateCar,
-            'tubclean': TubManager,
-            'tubhist': ShowHistogram,
-            'tubplot': ShowPredictionPlots,
-            'tubcheck': TubCheck,
-            'makemovie': MakeMovie,
-            'sim': Sim,
-                }
-~~~
-#### FindCar command
-No args. 
-Run: 
-
-~~~
-        print('Looking up your computer IP address...')
-        s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-        s.connect(("8.8.8.8",80))
-        ip = s.getsockname()[0] 
-        print('Your IP address: %s ' %s.getsockname()[0])
-        s.close()
-        
-        print("Finding your car's IP address...")
-        cmd = "sudo nmap -sP " + ip + "/24 | awk '/^Nmap/{ip=$NF}/B8:27:EB/{print ip}'"
-        print("Your car's ip address is:" )
-        os.system(cmd)
-~~~
-#### CreateCar command
-
-~~~
-        parser = argparse.ArgumentParser(prog='createcar', usage='%(prog)s [options]')
-        parser.add_argument('--path', default=None, help='path where to create car folder')
-        parser.add_argument('--template', default=None, help='name of car template to use')
-        parser.add_argument('--overwrite', action='store_true', help='should replace existing files')
-~~~
 
 
-#### ShowHistogram command
-Produce a histogram of record type frequency in the given tub
 
-#### ShowPredictionPlots command
-Plot model predictions for angle and throttle against data from tubs.
-
-## Setup option: package_data  with extra_files entry
-These files are passed into setup. 
-
-Template files are copied into the target directory;
-* `config_defaults.py` - Settings for i.e. Image res, Loop frequency, Paths, PWM settings
-* `donkey2.py` - Functions `drive`, `train`. 
-* `square.py` - Functions `drive`, `train`. Alternate? Web controller? Delete this???
-* `time_stack.py` - Functions `drive`, `train`. Alternate? Delete this???
-* `tk1.py` - Script to drive a donkey car using a webserver hosted on the vehicle. ? 
-
-## Setup option: extras_require
-
-## Setup option: excluded
-`exclude=(['tests', 'docs', 'site', 'env'])`
 
