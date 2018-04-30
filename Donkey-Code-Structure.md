@@ -7,7 +7,7 @@
 1. The github repo is cloned to local. 
 1. The repo package is installed `pip install setup.py`
     1. An egg link is created ./anaconda3/lib/python3.6/site-packages/donkeycar.egg-link, pointing to the local git repo
-    1. A CLI entry point is created at /bin/donkey = `execute_from_command_line()`; [entry_points](#entry_points)
+    1. A CLI [entry point](#entry_points) is created at /bin/donkey = `execute_from_command_line()`; 
 1. The createcar command is called
 
 # Installation process
