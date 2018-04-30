@@ -2,7 +2,10 @@
 (#some-markdown-heading) 
 
 [create an anchor](#anchors-in-markdown)
-(# Installation on RPi)
+
+[[Link-name1|#installation-on-rpi]]
+
+# Installation on RPi
 
 After setup and pull of the repo, the package is installed;
 ~~~
