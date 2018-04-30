@@ -116,3 +116,7 @@ Template files are copied into the target directory;
 * `tk1.py` - Script to drive a donkey car using a webserver hosted on the vehicle. ? 
 
 ## Setup option: extras_require
+
+## Setup option: excluded
+`exclude=(['tests', 'docs', 'site', 'env'])`
+
