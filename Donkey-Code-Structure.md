@@ -6,7 +6,8 @@
 
 1. The github repo is cloned to local. 
 1. The repo package is installed `pip install setup.py`
-    a. This 
+    i. Files are copied in
+    i. A CLI entry point is created at /bin/donkey = `execute_from_command_line()`
 
 # Installation process
 ## Install
