@@ -41,11 +41,15 @@ setup(name='donkeycar',
 )
 ~~~
 
+## `entry_points`
+
+The most popular kind of entry point is the "console_script" entry point, which points to a function that you want made available as a command-line tool to whoever installs your package. This goes into your setup.py like:
+
 ## extra_files
 These template files are copied into the target directory;
 * `config_defaults.py` - Settings for i.e. Image res, Loop frequency, Paths, PWM settings
 * `donkey2.py` - Functions `drive`, `train`. 
-* `square.py` - Functions `drive`, `train`. Alternate? Web controller? Template?? Delete this???
+* `square.py` - Functions `drive`, `train`. Alternate? Web controller? Delete this???
 * `time_stack.py` - Functions `drive`, `train`. Alternate? Delete this???
 * `tk1.py` - Script to drive a donkey car using a webserver hosted on the vehicle. ? 
 
