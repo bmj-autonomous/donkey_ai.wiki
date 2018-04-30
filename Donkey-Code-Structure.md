@@ -8,9 +8,11 @@
 ## Installation on RPi
 
 After setup and pull of the repo, the package is installed;
+
 ~~~
 pip install -e donkeycar
 ~~~
+
 The flag -e: Install a local project in "editable" mode. 
 
 Alternatively, 
@@ -68,7 +70,7 @@ The exposed args are all subclassed from `BaseCommand`, which is a CLI arg parse
             'sim': Sim,
                 }
 
-#### `FindCar`
+#### FindCar
 No args. 
 Run: 
 
@@ -85,13 +87,21 @@ Run:
         print("Your car's ip address is:" )
         os.system(cmd)
 ~~~
-#### `CreateCar`
+#### CreateCar
+
 ~~~
         parser = argparse.ArgumentParser(prog='createcar', usage='%(prog)s [options]')
         parser.add_argument('--path', default=None, help='path where to create car folder')
         parser.add_argument('--template', default=None, help='name of car template to use')
         parser.add_argument('--overwrite', action='store_true', help='should replace existing files')
 ~~~
+
+
+#### ShowHistogram
+Produce a histogram of record type frequency in the given tub
+
+#### ShowPredictionPlots
+Plot model predictions for angle and throttle against data from tubs.
 
 ## `extra_files`
 These template files are copied into the target directory;
