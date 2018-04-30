@@ -49,18 +49,3 @@ if __name__ == '__main__':
 ~~~
 
 Therefore, the defined mapping `donkeycar=donkeycar.management.base:execute_from_command_line` is loaded, and the `execute_from_command_line()' function is called. 
-
-## Setup option: entry_points
-From SO: The most popular kind of entry point is the "console_script" entry point, which points to a function that you want made available as a command-line tool to whoever installs your package. 
-
-In this case, the function `execute_from_command_line()` is exposed to CLI by calling `donkey` with a command. (This links into the base.py?). 
-
-~~~
-~$ which donkey
-/home/batman/anaconda3/bin/donkey
-~~~
-
-
-
-
-
