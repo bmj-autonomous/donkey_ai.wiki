@@ -17,7 +17,7 @@ The exposed args are all subclassed from `BaseCommand`.
                 }
 
 ~~~
-## FindCar command
+## findcar=FindCar
 No args. 
 Run: 
 
@@ -34,7 +34,7 @@ Run:
         print("Your car's ip address is:" )
         os.system(cmd)
 ~~~
-## CreateCar command
+## createcar=CreateCar
 
 ~~~
         parser = argparse.ArgumentParser(prog='createcar', usage='%(prog)s [options]')
