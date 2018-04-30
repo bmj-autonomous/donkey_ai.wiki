@@ -1,1 +1,50 @@
-asdf
+### Exposed commands 
+
+The exposed args are all subclassed from `BaseCommand`, which is a CLI arg parser. 
+
+~~~
+    commands = {
+            'createcar': CreateCar,
+            'findcar': FindCar,
+            'calibrate': CalibrateCar,
+            'tubclean': TubManager,
+            'tubhist': ShowHistogram,
+            'tubplot': ShowPredictionPlots,
+            'tubcheck': TubCheck,
+            'makemovie': MakeMovie,
+            'sim': Sim,
+                }
+~~~
+#### FindCar command
+No args. 
+Run: 
+
+~~~
+        print('Looking up your computer IP address...')
+        s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        s.connect(("8.8.8.8",80))
+        ip = s.getsockname()[0] 
+        print('Your IP address: %s ' %s.getsockname()[0])
+        s.close()
+        
+        print("Finding your car's IP address...")
+        cmd = "sudo nmap -sP " + ip + "/24 | awk '/^Nmap/{ip=$NF}/B8:27:EB/{print ip}'"
+        print("Your car's ip address is:" )
+        os.system(cmd)
+~~~
+#### CreateCar command
+
+~~~
+        parser = argparse.ArgumentParser(prog='createcar', usage='%(prog)s [options]')
+        parser.add_argument('--path', default=None, help='path where to create car folder')
+        parser.add_argument('--template', default=None, help='name of car template to use')
+        parser.add_argument('--overwrite', action='store_true', help='should replace existing files')
+~~~
+
+
+#### ShowHistogram command
+Produce a histogram of record type frequency in the given tub
+
+#### ShowPredictionPlots command
+Plot model predictions for angle and throttle against data from tubs.
+
