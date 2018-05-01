@@ -9,7 +9,7 @@
     1. The [setup.py](https://github.com/MarcusJones/donkey_ai/wiki/Install:-options-in-setup.py) script has various options set
     1. An egg link is created ./anaconda3/lib/python3.6/site-packages/donkeycar.egg-link, pointing to the local git repo
     1. A CLI [entry point](#entry_points) is created at /bin/donkey = `execute_from_command_line()`; 
-1. From the [3-donkey CLI](#donkey-command), the [createcar](#31-donkey-createcar) command is called
+1. From the [donkey CLI](#3-donkey-command), the [createcar](#31-donkey-createcar) command is called
 
 # 1. Clone repo
 `git clone ...`
