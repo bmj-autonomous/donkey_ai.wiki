@@ -4,7 +4,7 @@
 
 
 
-1. The github repo is [cloned](#clone-repo) to local. 
+1. The github repo is [cloned](#1.-clone-repo) to local. 
 1. The repo package is [installed](#install) `pip install setup.py`
     1. The [setup.py](https://github.com/MarcusJones/donkey_ai/wiki/Install:-options-in-setup.py) script has various options set
     1. An egg link is created ./anaconda3/lib/python3.6/site-packages/donkeycar.egg-link, pointing to the local git repo
