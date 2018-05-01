@@ -1,18 +1,17 @@
-# Table of Contents
-
-*Testing TOC...*
+<!--- *Testing TOC...*
 * [Installation on RPi](#installation-on-rpi)
-* 
+* and --->
+
+
 
 1. The github repo is cloned to local. 
-1. The repo package is installed `pip install setup.py`
+1. The repo package is [installed](#install) `pip install setup.py`
     1. The [setup.py](https://github.com/MarcusJones/donkey_ai/wiki/Install:-options-in-setup.py) script has various options set
     1. An egg link is created ./anaconda3/lib/python3.6/site-packages/donkeycar.egg-link, pointing to the local git repo
     1. A CLI [entry point](#entry_points) is created at /bin/donkey = `execute_from_command_line()`; 
 1. The createcar command is called
 
-# Installation process
-## Install
+# Install
 After setup and pull of the repo, the package is installed;
 
 ~~~
@@ -30,7 +29,7 @@ Does the same, except with no pip environment tracking.
 
 
 
-## donkey command
+# donkey command
 
 When calling 'donkey' at CLI, the /bin/donkey file is called;
 ~~~
