@@ -11,10 +11,10 @@
     1. A CLI [entry point](#entry_points) is created at /bin/donkey = `execute_from_command_line()`; 
 1. The createcar command is called
 
-# Clone repo
+# 1. Clone repo
 `git clone ...`
 
-# Install
+# 2. Install
 After setup and pull of the repo, the package is installed;
 
 ~~~
@@ -32,7 +32,7 @@ Does the same, except with no pip environment tracking.
 
 
 
-# donkey command
+# 3. donkey command
 
 When calling 'donkey' at CLI, the /bin/donkey file is called;
 ~~~
@@ -51,3 +51,5 @@ if __name__ == '__main__':
 ~~~
 
 Therefore, the defined mapping `donkeycar=donkeycar.management.base:execute_from_command_line` is loaded, and the `execute_from_command_line()' function is called. 
+
+## 3.1 donkey createcar
