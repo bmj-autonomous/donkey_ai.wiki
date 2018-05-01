@@ -59,14 +59,12 @@ Default setup:
 
 Other options;
 * `--path` path where to create car folder
-* `--template name of car template to use
+* `--template` name of car template to use
 * `--overwrite` should replace existing files
 
 This command performs the following steps;
 1. Creates base path and folders /models, /data, /logs
-1. Copies the template file (default) donkey2.py
-1. Copies config_default.py 
-1. Copies manage.py
-1. Copies config.py
+1. Copies the template file (default is `donkey2.py`) into `/manage.py`
+1. Copies `config_default.py`  into `config.py`
 
-`TEMPLATES_PATH = os.path.join(PACKAGE_PATH, 'templates')`
+
