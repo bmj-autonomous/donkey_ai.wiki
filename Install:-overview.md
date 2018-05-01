@@ -53,10 +53,20 @@ if __name__ == '__main__':
 Therefore, the defined mapping `donkeycar=donkeycar.management.base:execute_from_command_line` is loaded, and the `execute_from_command_line()' function is called. 
 
 ## 3.1 donkey createcar
+
 Default setup:
 `donkey createcar --path ~/d2`
 
-*        `--path` path where to create car folder
-*        `--template1 name of car template to use
-*        `--overwrite` should replace existing files
-        
+Other options;
+* `--path` path where to create car folder
+* `--template name of car template to use
+* `--overwrite` should replace existing files
+
+This command performs the following steps;
+1. Creates base path and folders /models, /data, /logs
+1. Copies the template file (default) donkey2.py
+1. Copies config_default.py 
+1. Copies manage.py
+1. Copies config.py
+
+`TEMPLATES_PATH = os.path.join(PACKAGE_PATH, 'templates')`
