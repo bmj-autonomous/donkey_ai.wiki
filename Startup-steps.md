@@ -4,8 +4,7 @@ Get IP of host and Pi:
 
 `~ $ hostname -I`
 
-Laptop 192.168.2.137
-Pi 192.168.2.127
+i.e.; Laptop 192.168.2.137     Pi 192.168.2.127
 
 1) usr@host ~ $ sudo donkey findcar # Scan for car
 2) usr@host ~ $ ping x.x.x.x # If you know the IP or resolved hostname
