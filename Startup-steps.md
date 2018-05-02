@@ -1,15 +1,19 @@
 # 1. Find car
+
+Get IP of host and Pi:
+`~ $ hostname -I`
+
 Laptop 192.168.2.137
 Pi 192.168.2.127
 
 1) usr@host ~ $ sudo donkey findcar # Scan for car
 2) usr@host ~ $ ping x.x.x.x # If you know the IP or resolved hostname
-3) usr@host ~ $ 
 
 If not found, log into the Pi:
 
 1) pi@dtwo ~ $ ping google.com # Check for network
-2) pi@dtwo ~ $ 
+
+
 
 # 2. Connect
 
