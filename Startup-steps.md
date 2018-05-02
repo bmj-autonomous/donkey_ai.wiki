@@ -1,6 +1,7 @@
 # 1. Find car
 
 Get IP of host and Pi:
+
 `~ $ hostname -I`
 
 Laptop 192.168.2.137
