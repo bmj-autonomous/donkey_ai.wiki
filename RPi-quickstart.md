@@ -1,10 +1,15 @@
+# Flash an image
 Download raspian https://www.raspberrypi.org/downloads/
 
 Download Etcher 
 
 Flashed 32gb disk with Raspian
+
 Works (on older RPi with no I2C)
+
+# Boot up
 login: pi
+
 pwd: raspberry
 
 Changed resolution on 3.5 screen by `sudo-raspiconfig`, advanced options, resolution
