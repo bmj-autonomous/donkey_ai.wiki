@@ -14,13 +14,14 @@ pwd: raspberry
 
 Changed resolution on 3.5 screen by `sudo-raspiconfig`, advanced options, resolution
 
-Wifi: 
-
-`sudo iwlist wlan0 scan`
-
 Changed keyboard layout
 sudo raspi-config
--> Localazation -> Generic KB -> English US
+-> Localization -> Generic KB -> English US
+
+
+# Wifi
+
+`sudo iwlist wlan0 scan`
 
 
 Open the wpa-supplicant configuration file in nano:
@@ -33,3 +34,4 @@ network={
     ssid="testing"
     psk="testingPassword"
 }
+
