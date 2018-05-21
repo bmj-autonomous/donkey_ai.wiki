@@ -30,8 +30,10 @@ Open the wpa-supplicant configuration file in nano:
 
 Go to the bottom of the file and add the following:
 
-`network={
+```
+network={
     ssid="testing"
     psk="testingPassword"
-}`
+}
+```
 
