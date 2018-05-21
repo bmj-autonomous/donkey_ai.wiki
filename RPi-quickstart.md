@@ -37,3 +37,15 @@ network={
 }
 ```
 
+# SSH
+Change hostname of pi: mjpi
+from `sudo raspi-config`:
+* Enable SSH 
+* Change file system size
+* Cange Hostname: mjpi mj
+
+Ping each other
+
+
+
+
