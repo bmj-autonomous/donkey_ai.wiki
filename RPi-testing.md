@@ -6,4 +6,4 @@ pwd: raspberry
 Changed resolution on 3.5 screen by `sudo-raspiconfig`, advanced options, resolution
 
 Wifi: 
-```sudo iwlist wlan0 scan```
+`sudo iwlist wlan0 scan`
